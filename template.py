@@ -5,7 +5,7 @@ class Solution:
     def __init__(self, test=False):
         self.test = test
         self.filename = "testinput.txt" if test else "input.txt"
-        self.data = None
+        self.data = open(self.filename, encoding="utf-8").read().rstrip()
 
     def solve(self):
         return None
