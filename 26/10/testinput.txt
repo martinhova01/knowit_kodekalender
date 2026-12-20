@@ -1,0 +1,11 @@
+navn:Salvie art:diptam bed:4 år:1999
+
+art:alrune bed:2
+år:2000
+
+navn:Ek bed:12
+art:gjellegress år:2026 notat:vannet
+
+navn:Timian art:Alrune bed:3 år:1850
+
+navn:Dill art:tentakula bed:tre år:1700
